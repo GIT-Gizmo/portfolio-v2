@@ -1,6 +1,6 @@
 'use client';
 
-/* eslint-disable @next/next/no-img-element */
+import Image from "next/image";
 import { cn } from "@/utils/cn";
 import { BackgroundGradientAnimation } from "./GradientAnimationBG";
 import { GlobeView } from "@/components/GlobeView";
@@ -90,9 +90,10 @@ export const BentoGridItem = ({
       <div className={`${id === 6 && 'flex justify-center'} h-full`}>
         <div className="w-full h-full absolute">
           {img && id !== 5 && (
-            <img
-              src={img}
+            <Image
+              src={img as string}
               alt={img}
+              fill
               className={cn(imgClassName, "object-cover object-center")}
             />
           )}
@@ -107,10 +108,11 @@ export const BentoGridItem = ({
             }`}
         >
           {spareImg && (
-            <img
-              src={spareImg}
+            <Image
+              src={spareImg as string}
               alt={spareImg}
-              className="object-cover object-center w-full h-full"
+              fill
+              className="object-cover object-center"
             />
           )}
         </div>
@@ -136,7 +138,7 @@ export const BentoGridItem = ({
 
           {id === 3 && (
             <div className="relative">
-              <img src={img} alt="grid bg" className="absolute bg-no-repeat" />
+              <Image src={img as string} alt="grid bg" fill className="absolute bg-no-repeat object-cover" />
               <AnimatedSkills />
             </div>
           )}

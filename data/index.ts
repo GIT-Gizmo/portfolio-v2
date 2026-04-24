@@ -42,7 +42,7 @@ export const gridItems = [
     className: "lg:col-span-2 md:col-span-3 md:row-span-2",
     imgClassName: "",
     titleClassName: "justify-center",
-    img: "/grid.svg",
+    img: "/grid.webp",
     spareImg: "",
   },
   {
@@ -52,8 +52,8 @@ export const gridItems = [
     className: "lg:col-span-2 md:col-span-3 md:row-span-1",
     imgClassName: "",
     titleClassName: "justify-start",
-    img: "/grid.svg",
-    spareImg: "/b4.svg",
+    img: "/grid.webp",
+    spareImg: "/b4.webp",
   },
 
   {
@@ -63,8 +63,8 @@ export const gridItems = [
     className: "md:col-span-3 md:row-span-2",
     imgClassName: "absolute right-0 bottom-0 md:-bottom-20 md:w-96 w-60",
     titleClassName: "justify-center md:justify-start lg:justify-center",
-    // img: "/b5.svg",
-    spareImg: "/grid.svg",
+    // img: "/b5.webp",
+    spareImg: "/grid.webp",
   },
   {
     id: 6,
@@ -431,28 +431,28 @@ export const workExperience = [
     title: "FullStack Dev - Adroit Hanyman",
     description: "Revamped the company website, enhancing user experience, leading to increased traffic and engagement.",
     className: "md:col-span-2",
-    thumbnail: "/exp1.svg",
+    thumbnail: "/exp1.webp",
   },
   {
     id: 2,
     title: "Frontend Dev - Swap Space",
     description: "Developed user interface & features for real estate company by translating Figma design using React.",
     className: "md:col-span-2", // change to md:col-span-2
-    thumbnail: "/exp2.svg",
+    thumbnail: "/exp2.webp",
   },
   {
     id: 3,
     title: "Contract Front Dev - EhazyPay",
     description: "Developed and maintained a landing page with intuitive user interface for a cryptocurrency vendor.",
     className: "md:col-span-2", // change to md:col-span-2
-    thumbnail: "/exp3.svg",
+    thumbnail: "/exp3.webp",
   },
   {
     id: 4,
     title: "Freelance Frontend Dev - Honeybiis",
     description: "Built an attractive and user-friendly restaurant landing page for a client.",
     className: "md:col-span-2",
-    thumbnail: "/exp4.svg",
+    thumbnail: "/exp4.webp",
   },
 ];
 
